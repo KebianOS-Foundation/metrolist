@@ -2,16 +2,16 @@ Format: 1.0
 Source: metrolist
 Binary: metrolist
 Architecture: amd64
-Version: 14.2.0-1
+Version: 14.2.0-2
 Checksums-Md5:
- 9d5f4b477aaaabbb929aab9aafcbcc80 450034 metrolist_14.2.0-1_amd64.deb
+ 62a9285c1908a42435caf58ad95f8962 419376 metrolist_14.2.0-2_amd64.deb
 Checksums-Sha1:
- c6ea9d481f1c568a3d792e974234766608e975ea 450034 metrolist_14.2.0-1_amd64.deb
+ a681fde3bf07ca22cc20cc5de03b5dedbfbb58c4 419376 metrolist_14.2.0-2_amd64.deb
 Checksums-Sha256:
- 2d6d8896f6094bb9a94414d52f974af401cd17c307441e96e16fa11501630ef3 450034 metrolist_14.2.0-1_amd64.deb
+ 9bcb4f6f97e1f2e38a6b6d6e31179c26dde7d360e1c5ffad29843acdbd74f4e2 419376 metrolist_14.2.0-2_amd64.deb
 Build-Origin: Debian
 Build-Architecture: amd64
-Build-Date: Thu, 24 Dec 2026 19:38:17 -0500
+Build-Date: Sat, 26 Dec 2026 02:03:30 -0500
 Installed-Build-Depends:
  autoconf (= 2.72-3.1),
  automake (= 1:1.17-4),
@@ -168,4 +168,4 @@ Environment:
  LC_PAPER="es_CO.UTF-8"
  LC_TELEPHONE="es_CO.UTF-8"
  LC_TIME="es_CO.UTF-8"
- SOURCE_DATE_EPOCH="1798158360"
+ SOURCE_DATE_EPOCH="1798164600"

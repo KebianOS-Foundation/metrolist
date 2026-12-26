@@ -3,6 +3,21 @@
 %:
 	dh $@
 
+override_dh_auto_install:
+	install -Dm644 metrolist.desktop debian/metrolist/usr/share/applications/metrolist.desktop
+	install -Dm644 metrolist.png debian/metrolist/usr/share/icons/hicolor/128x128/apps/metrolist.png
+	install -Dm644 LICENSE debian/metrolist/usr/share/doc/metrolist/LICENSE
+	install -Dm755 metrolist.AppImage debian/metrolist/usr/lib/metrolist/metrolist.AppImage
 
-override_dh_builddeb:
-	dh_builddeb -- -Zzstd -z22 --threads-max=$(shell nproc)
+
+override_dh_auto_configure:
+	true
+
+override_dh_auto_build:
+	true
+
+override_dh_auto_test:
+	true
+
+override_dh_strip:
+	true

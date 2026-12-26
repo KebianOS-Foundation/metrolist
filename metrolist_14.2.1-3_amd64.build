@@ -1,0 +1,76 @@
+ dpkg-buildpackage -us -uc -ui -b -Zxz -z9 -j4
+dpkg-buildpackage: información: paquete fuente metrolist
+dpkg-buildpackage: información: versión de las fuentes 14.2.1-3
+dpkg-buildpackage: información: distribución de las fuentes stable
+dpkg-buildpackage: información: fuentes modificadas por Daniel Magon <danny.mg302@gmail.com>
+ dpkg-source -Zxz -z9 --before-build .
+dpkg-buildpackage: información: arquitectura del sistema amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   debian/rules override_dh_auto_configure
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/metrolist/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/metrolist/build'
+   debian/rules override_dh_auto_build
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/metrolist/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/metrolist/build'
+   debian/rules override_dh_auto_test
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/metrolist/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/metrolist/build'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/metrolist/build'
+install -Dm644 metrolist.desktop debian/metrolist/usr/share/applications/metrolist.desktop
+install -Dm644 metrolist.png debian/metrolist/usr/share/icons/hicolor/128x128/apps/metrolist.png
+install -Dm644 LICENSE debian/metrolist/usr/share/doc/metrolist/LICENSE
+install -Dm755 metrolist.AppImage debian/metrolist/usr/lib/metrolist/metrolist.AppImage
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/metrolist/build'
+   dh_installdocs
+   dh_installchangelogs
+   dh_icons
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_dwz -a
+dwz: debian/metrolist/usr/lib/metrolist/metrolist.AppImage: .debug_info section not present
+   debian/rules override_dh_strip
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/metrolist/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/metrolist/build'
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+dpkg-shlibdeps: aviso: couldn't parse dynamic symbol definition: no symbols
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: construyendo el paquete `metrolist' en `../metrolist_14.2.1-3_amd64.deb'.
+ dpkg-genbuildinfo --build=binary -O../metrolist_14.2.1-3_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../metrolist_14.2.1-3_amd64.changes
+dpkg-genchanges: información: binary-only upload (no source code included)
+ dpkg-source -Zxz -z9 --after-build .
+dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
+Now running lintian metrolist_14.2.1-3_amd64.changes ...
+E: metrolist: embedded-library zlib [usr/lib/metrolist/metrolist.AppImage]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:19]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:20]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:4]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:5]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:6]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:7]
+W: metrolist: debian-changelog-line-too-long [usr/share/doc/metrolist/changelog.Debian.gz:8]
+W: metrolist: maintainer-script-ignores-errors [postinst]
+W: metrolist: no-manual-page [usr/bin/metrolist]
+W: metrolist: shared-library-lacks-prerequisites [usr/lib/metrolist/metrolist.AppImage]
+Finished running lintian.

@@ -1,5 +1,5 @@
 Source: metrolist
-Section: media
+Section: sound
 Priority: optional
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
 Build-Depends: debhelper-compat (= 13)

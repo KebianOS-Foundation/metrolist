@@ -1,23 +1,17 @@
-.PHONY: build clean build-clean install simualted
+all: deb
 
-build:
+deb: clean
 	mkdir -p build
-	cp -r debian usr opt build/
-	cd build && debuild -us -uc -b
+	cp -r debian metrolist.AppImage metrolist.desktop metrolist.png LICENSE build
+	cd build && debuild -b -us -uc -Zxz -z9 -j$$(nproc)
+	mkdir -p deb
+	mv *.deb *.changes *.buildinfo *.build deb
 
 clean:
-	rm -rf build *.build* *.changes *.deb
+	rm -rf *.deb *.changes *.buildinfo *.build
 
-build-clean:
-	rm -rf build *.build* *.changes *.deb
-	mkdir -p build
-	cp -r debian opt usr build/
-	cd build && debuild -us -uc -b
+purge: clean
+	rm -rf build
 
-install:
-	make build
-	sudo apt install ./kebianos*.deb -y
+.PHONY: all clean deb
 
-simulated: 
-	make build
-	apt install -s ./*.deb

@@ -1,11 +1,42 @@
+metrolist (14.2.1-3) stable; urgency=medium
+
+  * Highlights
+    - Mix, with a transition editor and live preview, on Android 8+ and Linux (@adrielGGmotion @maximillions-dev @nyxiereal)
+    - Songs start faster for signed-out listeners and free accounts on Android and desktop (@nyxiereal)
+    - Smoother app, and lower CPU, GPU and memory use on desktop (@nyxiereal @heladeradr)
+    - Better remote control navigation on Android TV and Fire TV (@nyxiereal @franz-rosenzweig)
+    - New desktop full screen player with the cover beside larger controls (@nyxiereal)
+  * New features
+    - Open Spotify and Apple Music links from search (@nyxiereal)
+    - Pick your Home sections and reorder Speed Dial pins (@nyxiereal)
+    - Save podcasts without an account (@nyxiereal)
+    - AI lyrics translation without an account or key (@nyxiereal)
+    - Song info while swiping the player artwork (@Oops6650)
+    - Keep the screen on during desktop playback (@nyxiereal @4LPH7)
+    - Christmas and Palestine app icons (@mostafaalagamy)
+  * Fixes
+    - Playback recovers after network and stream failures (@nyxiereal)
+    - Playlist imports finish and match the right song versions (@nyxiereal @angrycat67)
+    - YouTube Music playlist and library changes sync reliably (@nyxiereal @CrackedOnTiti @Klavaro66)
+    - More reliable Sonos, DLNA and Windows media keys (@nyxiereal)
+
+ -- Daniel Magon <danny.mg302@gmail.com>  Sat, 26 Dec 2026 12:34:00 -0500
+
+
+metrolist (14.2.0-3) stable; urgency=low
+
+  * Cambio de forma de empaquetado
+
+ -- Daniel Magon <danny.mg302@gmail.com>  Sat, 26 Dec 2026 02:05:00 -0500
+
 metrolist (14.2.0-2) stable; urgency=medium
 
   * Se añadio un postinst para corregir el problema con el appimage
 
- -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 21:10:00 -0500
+ -- Daniel Magon <danny.mg302@gmail.com>  Thu, 24 Dec 2026 21:10:00 -0500
 
 metrolist (14.2.0-1) stable; urgency=low
 
   * Primer pre-empaquetado
 
- -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 19:26:00 -0500
+ -- Daniel Magon <danny.mg302@gmail.com>  Thu, 24 Dec 2026 19:26:00 -0500
