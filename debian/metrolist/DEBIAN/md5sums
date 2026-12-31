@@ -1,6 +1,5 @@
 8b7a796b5767d27b4ee3720e67a19830  usr/lib/metrolist/metrolist-desktop-linux-x64-14.2.1.AppImage
 7aa49f0d6584c24775d5a55641272cb3  usr/share/applications/metrolist.desktop
-0ef875be07b94ab0dc5cf90cba475faf  usr/share/doc-base/metrolist.metrolist
-876bbb2ae3cd2f7152af390f4894692a  usr/share/doc/metrolist/changelog.Debian.gz
-cf92e026c57fa4b38334e004c89a7984  usr/share/doc/metrolist/copyright
+29040502bf2eb7804163e3fdb8cf7aaa  usr/share/doc/metrolist/changelog.Debian.gz
+e486332d7a5a8a8f43712b833382f0ae  usr/share/doc/metrolist/copyright
 fc18eb0acd757269dd7aeb854d4cf5de  usr/share/icons/hicolor/scalable/apps/metrolist.svg

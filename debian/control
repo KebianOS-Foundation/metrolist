@@ -7,11 +7,9 @@ Build-Depends:
  debhelper-compat (= 13)
 Standards-Version: 4.7.2
 Homepage: https://metrolist.cc/
-#Vcs-Browser: https://salsa.debian.org/debian/metrolist
-#Vcs-Git: https://salsa.debian.org/debian/metrolist.git
 
 Package: metrolist
-Architecture: any
+Architecture: amd64
 Depends:
  ${misc:Depends}
 Description: Su app de streaming y reproduccion de musica preferido Metrolist
