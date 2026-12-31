@@ -1,11 +1,13 @@
-metrolist (14.2.0-2) stable; urgency=medium
+metrolist (14.2.1-4) unstable; urgency=medium
 
-  * Se añadio un postinst para corregir el problema con el appimage
+  * Actualizacion de vercion
 
- -- Daniel Magon <danny.mg302@gmail.com>  Thu, 24 Dec 2026 21:10:00 -0500
+ -- Danny <danny.mg302@gmail.com>  Wed, 30 Dec 2026 22:13:45 -0500
 
-metrolist (14.2.0-1) stable; urgency=low
+metrolist (14.2.1-2) unstable; urgency=medium
 
-  * Primer pre-empaquetado
+  * Initial release. (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+  * Cambios en licencia
+  * Cambio de empaquetado
 
- -- Daniel Magon <danny.mg302@gmail.com>  Thu, 24 Dec 2026 19:26:00 -0500
+ -- Danny <danny.mg302@gmail.com>  Wed, 30 Dec 2026 22:11:52 -0500

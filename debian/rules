@@ -1,23 +1,26 @@
 #!/usr/bin/make -f
 
+# See debhelper(7) (uncomment to enable).
+# Output every command that modifies files on the build system.
+#export DH_VERBOSE = 1
+
+
+# See FEATURE AREAS in dpkg-buildflags(1).
+#export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+# See ENVIRONMENT in dpkg-buildflags(1).
+# Package maintainers to append CFLAGS.
+#export DEB_CFLAGS_MAINT_APPEND  = -Wall -pedantic
+# Package maintainers to append LDFLAGS.
+#export DEB_LDFLAGS_MAINT_APPEND = -Wl,--as-needed
+
+
 %:
 	dh $@
 
-override_dh_auto_install:
-	install -Dm644 metrolist.desktop debian/metrolist/usr/share/applications/metrolist.desktop
-	install -Dm644 metrolist.png debian/metrolist/usr/share/icons/hicolor/128x128/apps/metrolist.png
-	install -Dm644 LICENSE debian/metrolist/usr/share/doc/metrolist/LICENSE
-	install -Dm755 metrolist.AppImage debian/metrolist/usr/lib/metrolist/metrolist.AppImage
 
-
-override_dh_auto_configure:
-	true
-
-override_dh_auto_build:
-	true
-
-override_dh_auto_test:
-	true
-
-override_dh_strip:
-	true
+# dh_make generated override targets.
+# This is an example for Cmake (see <https://bugs.debian.org/641051>).
+#override_dh_auto_configure:
+#	dh_auto_configure -- \
+#	-DCMAKE_LIBRARY_PATH=$(DEB_HOST_MULTIARCH)

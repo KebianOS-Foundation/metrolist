@@ -1,11 +1,10 @@
 Package: metrolist
-Version: 14.2.0-2
+Version: 14.2.1-4
 Architecture: amd64
-Maintainer: Daniel Magon <danny.mg302@gmail.com>
-Installed-Size: 956
-Depends: libwebkit2gtk-4.1-0
-Section: media
+Maintainer: Danny <danny.mg302@gmail.com>
+Installed-Size: 947
+Section: sound
 Priority: optional
 Homepage: https://metrolist.cc/
-Description: App de streaming Metrolist
- App de streaming y reproduccion de musica echa por metrolistgroup
+Description: Su app de streaming y reproduccion de musica preferido Metrolist
+ Metrolist es una app de streaming gratis y de codigo abierto.
